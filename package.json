@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "build": "twofold build",
     "serve": "twofold serve",
-    "start": "twofold start"
+    "start": "twofold start",
+    "seed": "tsx app/data/seed.ts"
   },
   "keywords": [],
   "license": "ISC",
@@ -17,11 +18,14 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
+    "@libsql/client": "^0.15.15",
     "@twofold/framework": "0.0.66",
+    "drizzle-orm": "^0.44.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-server-dom-webpack": "19.1.0",
     "tailwindcss": "^4.1.11",
+    "tsx": "^4.20.6",
     "zod": "4.0.5"
   },
   "devDependencies": {

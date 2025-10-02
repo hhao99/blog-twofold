@@ -2,6 +2,8 @@ import TwofoldFramework from "@twofold/framework/twofold-framework";
 import { LayoutProps } from "@twofold/framework/types";
 import { Toaster } from "../components/toaster";
 import "./global.css";
+import Header from "../components/header";
+import Footer from "../components/footer";
 
 export default function Layout({ children }: LayoutProps) {
   return (
@@ -12,8 +14,10 @@ export default function Layout({ children }: LayoutProps) {
         <meta charSet="utf-8" />
       </head>
       <body className="relative min-h-dvh">
+        <Header />
         <main className="mx-auto max-w-7xl grow px-4 py-8">{children}</main>
-
+        
+        <Footer />
         <Toaster />
       </body>
 
