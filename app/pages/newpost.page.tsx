@@ -1,4 +1,5 @@
 import { createPost } from "@/app/actions/posts";
+import MDEditor  from "../components/posts/mdeditor";
 export default function NewPostPage() {
   return (
     <div className="max-w-md mx-auto mt-10">
@@ -33,13 +34,14 @@ export default function NewPostPage() {
           <label className="block text-sm font-medium mb-1" htmlFor="content">
             Content
           </label>
-          <textarea
+          {/* <textarea
             id="content"
             name="content"
             required
             className="w-full border border-gray-300 rounded px-3 py-2"
             rows={5}
-          ></textarea>
+          ></textarea> */}
+          <MDEditor />
         </div>
         <button
           type="submit"

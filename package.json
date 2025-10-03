@@ -21,9 +21,11 @@
     "@libsql/client": "^0.15.15",
     "@twofold/framework": "0.0.66",
     "drizzle-orm": "^0.44.6",
+    "easymde": "^2.20.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-server-dom-webpack": "19.1.0",
+    "react-simplemde-editor": "^5.2.0",
     "tailwindcss": "^4.1.11",
     "tsx": "^4.20.6",
     "zod": "4.0.5"
